@@ -2,13 +2,21 @@
 
 > **Read-only archive of released versions of tryhackx/flarum-advanced-pages.** Not for installation: use [Packagist](https://packagist.org/packages/tryhackx/flarum-advanced-pages) or the [upstream repository](https://github.com/TryHackX/flarum-advanced-pages).
 
-**0** versions archived · Latest: [`2.7.0`](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v2.7.0) · License: `MIT` · Flarum: `^2.1`
+**9** versions archived · Latest: [`2.7.0`](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v2.7.0) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `1.0.3` | 2026-04-12 | `^1.8` | [Browse](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v1.0.3) |
+| `2.2.0` | 2026-06-21 | `^2.0.0-rc.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v2.2.0) |
+| `2.3.1` | 2026-07-06 | `^2.0.0-rc.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v2.3.1) |
+| `2.4.1` | 2026-10-20 | `^2.0.2` | [Browse](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v2.4.1) |
+| `2.4.3` | 2026-10-28 | `^2.0.2` | [Browse](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v2.4.3) |
+| `2.4.4` | 2026-12-23 | `^2.0.2` | [Browse](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v2.4.4) |
+| `2.5.0` | 2026-12-23 | `^2.0.2` | [Browse](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v2.5.0) |
+| `2.6.0` | 2026-12-26 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v2.6.0) |
+| `2.7.0` | 2026-12-26 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-advanced-pages/tree/archive/v2.7.0) |
 
 Catalog entry: [packages/tryhackx-flarum-advanced-pages.json](https://github.com/flarchive/archive-index/blob/main/packages/tryhackx-flarum-advanced-pages.json)
 
