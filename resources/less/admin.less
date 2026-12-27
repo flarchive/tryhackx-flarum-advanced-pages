@@ -1,0 +1,260 @@
+@import 'editor';
+
+.AdvancedPages-listTop {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+
+  .FormControl {
+    flex: 1;
+    min-width: 180px;
+    max-width: 360px;
+  }
+}
+
+.AdvancedPages-empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--muted-color);
+}
+
+.AdvancedPages-table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th,
+  td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--control-bg);
+  }
+
+  th {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--muted-color);
+  }
+}
+
+.AdvancedPages-row {
+  > td {
+    transition: background 0.15s ease, box-shadow 0.12s ease;
+  }
+
+  &:hover > td {
+    background: var(--control-bg);
+  }
+
+  &.is-dragging {
+    opacity: 0.35;
+  }
+
+  &.drop-into > td {
+    background: var(--control-bg);
+    box-shadow: inset 0 2px 0 var(--primary-color), inset 0 -2px 0 var(--primary-color);
+  }
+
+  &.drop-before > td {
+    box-shadow: inset 0 2px 0 var(--primary-color);
+  }
+
+  &.drop-after > td {
+    box-shadow: inset 0 -2px 0 var(--primary-color);
+  }
+
+  &.just-moved > td {
+    animation: AdvancedPages-moved 0.7s ease;
+  }
+}
+
+@keyframes AdvancedPages-moved {
+  from {
+    background: var(--primary-color);
+  }
+}
+
+.AdvancedPages-table .AdvancedPages-title {
+  padding-left: ~"calc(12px + var(--depth) * 26px)";
+
+  .Button {
+    display: flex;
+    gap: 8px;
+    padding: 0;
+    height: auto;
+    font-weight: 600;
+    text-align: left;
+    white-space: normal;
+    color: var(--text-color);
+
+    &:hover {
+      color: var(--link-color);
+    }
+
+    .icon {
+      margin-right: 7px;
+    }
+  }
+
+  a {
+    font-size: 12px;
+    color: var(--muted-color);
+    overflow-wrap: anywhere;
+  }
+}
+
+.AdvancedPages-type {
+  white-space: nowrap;
+
+  .icon {
+    width: 1.3em;
+    margin-right: 2px;
+    text-align: center;
+    color: var(--muted-color);
+  }
+}
+
+.AdvancedPages-chip {
+  display: inline-block;
+  margin: 2px 4px 2px 0;
+  padding: 2px 9px;
+  border-radius: 12px;
+  font-size: 12px;
+  white-space: nowrap;
+  background: var(--control-bg);
+  color: var(--control-color);
+
+  .AdvancedPages-row:hover & {
+    background: var(--body-bg);
+  }
+}
+
+.AdvancedPages-row .AdvancedPages-chip--everyone {
+  background: var(--alert-success-bg);
+  color: var(--alert-success-color);
+}
+
+.AdvancedPages-row .AdvancedPages-chip--draft,
+.AdvancedPages-row .AdvancedPages-chip--hidden {
+  background: var(--alert-bg);
+  color: var(--alert-color);
+}
+
+.AdvancedPages-views {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+
+  strong,
+  small {
+    display: block;
+    font-weight: normal;
+  }
+
+  small {
+    color: var(--muted-color);
+  }
+}
+
+.AdvancedPages-actions {
+  white-space: nowrap;
+
+  .Button {
+    margin-right: 4px;
+  }
+
+  .AdvancedPages-row:hover & .Button {
+    background: var(--body-bg);
+  }
+}
+
+.AdvancedPages-dragHandle {
+  display: inline-block;
+  padding: 8px 10px;
+  color: var(--muted-color);
+  cursor: grab;
+
+  &:hover {
+    color: var(--text-color);
+  }
+
+  &:active {
+    cursor: grabbing;
+  }
+
+  @media (hover: none) {
+    display: none;
+  }
+}
+
+.AdvancedPages-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  color: var(--muted-color);
+
+  .Select {
+    margin-left: auto;
+  }
+}
+
+@media @phone {
+  .AdvancedPages-table {
+    &,
+    tbody,
+    tr,
+    td {
+      display: block;
+    }
+
+    thead {
+      display: none;
+    }
+
+    tr {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--control-bg);
+    }
+
+    td {
+      padding: 3px 0;
+      border: 0;
+    }
+
+    .AdvancedPages-title {
+      padding-left: ~"calc(var(--depth) * 16px)";
+    }
+
+    .AdvancedPages-type,
+    .AdvancedPages-visibility {
+      display: inline-block;
+      margin-right: 12px;
+    }
+  }
+
+  .AdvancedPages-row:hover > td {
+    background: none;
+  }
+
+  .AdvancedPages-views strong,
+  .AdvancedPages-views small {
+    display: inline-block;
+    margin-right: 10px;
+  }
+}
+
+.AdvancedPages-support .icon {
+  color: #e74c3c;
+}
+
+.ResetExtensionSettingsModal .Form-controls .Button:not(.Button--primary):not(.Button--danger) {
+  background: var(--control-bg);
+  color: var(--control-color);
+}
+
+.ExtensionPage-tabs .Tabs-tabIcon {
+  position: relative;
+  top: 1.5px;
+}
